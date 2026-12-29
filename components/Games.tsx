@@ -20,7 +20,7 @@ export default function Games(props: Props) {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-8">
           {games.map((game, index) => (
             <Link
               key={game.id}
@@ -28,7 +28,7 @@ export default function Games(props: Props) {
               className="group relative overflow-hidden rounded-xl transition-all duration-300 hover:scale-105"
             >
               {/* Background Image */}
-              <div className="relative h-80 w-full overflow-hidden">
+              <div className="relative h-60 w-60 overflow-hidden">
                 <Image
                   src={game.background}
                   alt={game.name}

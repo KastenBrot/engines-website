@@ -22,6 +22,13 @@ import {
   SF6Background,
   VFB,
   LEETCAMP,
+  iracingBackground,
+  iracingLogo,
+  iracingPlaceholder,
+  LolPlaceholder,
+  RLPlaceholder,
+  ValorantPlaceholder,
+  Sf6Placeholder,
 } from "@/public";
 
 import { Discord, Twitter, Twitch, Instagram } from "./components/SVGs/Socials";
@@ -167,8 +174,10 @@ export const games = [
     name: "League of Legends",
     icon: LeagueOfLegends,
     link: "games/lol",
-    background: LolBackground,
+    background: LolPlaceholder,
   },
+
+  /*
   {
     id: "overwatch",
     name: "Overwatch",
@@ -176,20 +185,24 @@ export const games = [
     link: "/games/overwatch",
     background: OWBackground,
   },
+  */
+
   {
     id: "rocketleague",
     name: "Rocket League",
     icon: RocketLeague,
     link: "/games/rocketleague",
-    background: RLBackground,
+    background: RLPlaceholder,
   },
   {
     id: "valorant",
     name: "Valorant",
     icon: Valorant,
     link: "/games/valorant",
-    background: ValorantBackground,
+    background: ValorantPlaceholder,
   },
+
+  /*
   {
     id: "cs2",
     name: "CS2",
@@ -197,6 +210,9 @@ export const games = [
     link: "/games/cs2",
     background: CS2Background,
   },
+  */
+
+ /*
   {
     id: "f123",
     name: "F1 2023",
@@ -204,6 +220,9 @@ export const games = [
     link: "/games/f1",
     background: F1Background,
   },
+*/
+
+  /*
   {
     id: "rainbowsix",
     name: "Rainbow Six Siege",
@@ -211,6 +230,9 @@ export const games = [
     link: "/games/rainbow",
     background: RainbowBackground,
   },
+  */
+
+  /*
   {
     id: "assettocorsa",
     name: "Assetto Corsa",
@@ -218,11 +240,20 @@ export const games = [
     link: "/games/assetto",
     background: AssettoBackground,
   },
+*/
+  {
+    id: "iracing",
+    name: "iRacing",
+    icon: iracingLogo,
+    link: "/games/iracing",
+    background: iracingPlaceholder,
+  },
+
   {
     id: "sf6",
     name: "Street Fighter 6",
     icon: StreetFighter6,
     link: "/games/sf6",
-    background: SF6Background,
+    background: Sf6Placeholder,
   }
 ];

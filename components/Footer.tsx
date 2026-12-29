@@ -76,6 +76,7 @@ export default function Footer(props: Props) {
                   LoL
                 </Link>
               </li>
+              {/*
               <li key="8">
                 <Link
                   href="/games/overwatch"
@@ -84,6 +85,7 @@ export default function Footer(props: Props) {
                   Overwatch
                 </Link>
               </li>
+              */}
               <li key="9">
                 <Link
                   href="/games/valorant"
@@ -100,25 +102,48 @@ export default function Footer(props: Props) {
                   Rocket League
                 </Link>
               </li>
-
+                {/*
               <li className="text-start">
                 <Link href="/games/cs2" className="hover:underline text-sm">
                   CS:GO
                 </Link>
               </li>
+              */}
+              {/*
               <li key="11">
                 <Link href="/games/f1" className="hover:underline text-sm">
                   F1 2023
                 </Link>
               </li>
+              */}
+              {/*
               <li key="12">
                 <Link href="/games/assetto" className="hover:underline text-sm">
                   Assetto Corsa
                 </Link>
               </li>
+              */}
+              {/*
               <li key="13">
                 <Link href="/games/rainbow" className="hover:underline text-sm">
                   Rainbow Six Siege
+                </Link>
+              </li>
+              */}
+              <li key="10">
+                <Link
+                  href="/games/iracing"
+                  className="hover:underline text-sm"
+                >
+                  iRacing
+                </Link>
+              </li>
+              <li key="10">
+                <Link
+                  href="/games/sf6"
+                  className="hover:underline text-sm"
+                >
+                  Streetfighter 6
                 </Link>
               </li>
             </ul>

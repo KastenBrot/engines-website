@@ -21,6 +21,7 @@ import Valorant from "@/public/games/valorant/Valorant.svg";
 import RocketLeague from "@/public/games/rocketleague/RocketLeague.svg";
 import RainbowSixSiege from "@/public/games/rainbow/RainbowSixSiege.svg";
 import StreetFighter6 from "@/public/games/sf6/StreetFighter6.svg";
+import iracingLogo from "@/public/games/iRacing/iRacing-Stacked-BW-White.svg"
 
 import LolBackground from "@/public/games/lol/lol-background.jpg";
 import OWBackground from "@/public/games/ow/ow-background.jpg";
@@ -31,6 +32,7 @@ import RainbowBackground from "@/public/games/rainbow/rainbow-background.jpg";
 import F1Background from "@/public/games/f1/f1-background.jpg";
 import AssettoBackground from "@/public/games/assetto/assetto-background.jpg";
 import SF6Background from "@/public/games/sf6/sf6-background.jpg";
+import iracingBackground from "@/public/games/iRacing/iRacingBackground.png"
 
 import LolScreenshot from "@/public/games/lol/lol-screenshot.jpg";
 import OWScreenshot from "@/public/games/ow/ow-screenshot.jpg";
@@ -41,9 +43,19 @@ import F1Screenshot from "@/public/games/f1/f1-screenshot.jpg";
 import RainbowScreenshot from "@/public/games/rainbow/rainbow-screenshot.jpg";
 import AssettoScreenshot from "@/public/games/assetto/assetto-screenshot.jpg";
 import SF6Screenshot from "@/public/games/sf6/sf6-screenshoot.jpg";
+import iracingScrenshot from "@/public/games/iRacing/iRacingPicture.png"
 
 import Simon from "@/public/board-members/Simon_serious-200x300.png";
 import Jonathan from "@/public/board-members/JADS-rotated-200x300.jpg";
+
+import iracingPlaceholder from "@/public/games/iRacing/iRacingPlaceholder.jpg"
+import LolPlaceholder from "@/public/games/lol/LolPlaceholder.jpg"
+import RLPlaceholder from "@/public/games/rocketleague/RLPlaceholder.jpg"
+import ValorantPlaceholder from "@/public/games/valorant/ValorantPlaceholder.jpg"
+import Sf6Placeholder from "@/public/games/sf6/Sf6Placeholder.jpg"
+
+import ProfilePlaceholder from "@/public/games/iRacing/ProfileOwner.png"
+import iRacingLeitung from "@/public/games/iRacing/iRacingLeitung.png"
 
 export {
   /* Hero Images */
@@ -87,6 +99,17 @@ export {
   RainbowScreenshot,
   AssettoScreenshot,
   SF6Screenshot,
+  iracingLogo,
+  iracingBackground,
+  iracingScrenshot,
+  iracingPlaceholder,
+  LolPlaceholder,
+  RLPlaceholder,
+  ValorantPlaceholder,
+  Sf6Placeholder,
+  ProfilePlaceholder,
+  iRacingLeitung,
+  
 
   /* BoardMembers */
   Simon,

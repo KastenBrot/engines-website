@@ -20,6 +20,11 @@ import {
   SF6Screenshot,
   ValorantBackground,
   ValorantScreenshot,
+  iracingLogo,
+  iracingBackground,
+  iracingScrenshot,
+  ProfilePlaceholder,
+  iRacingLeitung,
 } from "@/public";
 import { Discord } from "@/components/SVGs/Socials";
 import { description } from "@/constants";
@@ -66,39 +71,12 @@ export default function Game({ params }: { params: { game: string } }) {
             {/* Description Card */}
             <div className="card-gradient rounded-xl p-8 border border-lightgray hover:border-primaryGreen transition-all duration-300 shadow-lg">
               <h2 className="title-gradient text-3xl lg:text-4xl pt-1 font-anek font-bold mb-6 bg-clip-text">
-                Über das Spiel
+                Über uns
               </h2>
               <p className="text-gray-300 leading-relaxed text-lg">{data.description}</p>
             </div>
 
-            {/* Contact Card */}
-            <div className="card-gradient2 rounded-xl p-8 border border-lightgray hover:border-primaryGreen transition-all duration-300 shadow-lg">
-              <h3 className="text-2xl font-anek font-bold mb-6 text-transparent bg-clip-text title-gradient">
-                Ansprechpartner
-              </h3>
-
-              <div className="flex flex-col space-y-4">
-                <div>
-                  <p className="text-gray-400 text-sm uppercase tracking-wide mb-1">
-                    Verantwortlich
-                  </p>
-                  <p className="text-xl font-bold text-white">{data.responsible.name}</p>
-                </div>
-
-                <a
-                  href={`https://discordapp.com/users/${data.responsible.discordId}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 mt-4 px-6 py-3 discord-gradient rounded-lg font-bold text-white transition-all duration-300 transform hover:scale-105 w-fit"
-                >
-                  <Discord />
-                  <span>{data.responsible.discordHandle}</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          {/* Right Column - Screenshot */}
+            {/* Right Column - Screenshot 
           <div className="relative h-full">
             <div className="relative rounded-xl overflow-hidden border-2 border-primaryGreen shadow-2xl group">
               <div className="absolute inset-0 bg-gradient-to-br from-primaryGreen to-transparent opacity-0 group-hover:opacity-20 transition-opacity duration-500 z-10"></div>
@@ -109,13 +87,63 @@ export default function Game({ params }: { params: { game: string } }) {
               />
             </div>
 
-            {/* Decorative elements */}
+            { Decorative elements}
             <div className="absolute -top-4 -right-4 w-24 h-24 bg-primaryGreen rounded-full opacity-20 blur-3xl -z-10"></div>
             <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-secondaryGreen rounded-full opacity-20 blur-3xl -z-10"></div>
           </div>
+          */}
+    
+          </div>
+
+          
+              {/* Contact Card */}
+            <div className="card-gradient2 rounded-xl p-8 border border-lightgray hover:border-primaryGreen transition-all duration-300 shadow-lg">
+
+              <div className="relative z-10 grid grid-cols-2">
+
+                
+
+                <div className="flex flex-col space-y-4">
+                  <h3 className="text-2xl font-anek font-bold mb-6 text-transparent bg-clip-text title-gradient">
+                  Ansprechpartner
+                </h3>
+                  <div>
+                    <p className="text-gray-400 text-sm uppercase tracking-wide mb-1">
+                      Verantwortlich
+                    </p>
+                    <p className="text-xl font-bold text-white">{data.responsible.name}</p>
+                  </div>
+
+                  <a
+                    href={`https://discordapp.com/users/${data.responsible.discordId}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-3 mt-4 px-6 py-3 discord-gradient rounded-lg font-bold text-white transition-all duration-300 transform hover:scale-105 w-fit"
+                  >
+                    <Discord  />
+                    <span class="relative z-10 text-white">{data.responsible.discordHandle}</span>
+                  </a>
+                </div>
+
+                  <div>
+                    <Image 
+                    src={data.profilepicture}
+                    alt={data.profilepicturealt}
+                     className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+              </div>
+              
+            </div>
+          
+          
+            
         </div>
 
+        
+
         {/* Additional Info Grid */}
+        {/* 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16">
           {data.additionalInfo.map((info, index) => (
             <div key={index} className="card-gradient rounded-lg p-6 border border-lightgray hover:border-primaryGreen transition-all duration-300 text-center group">
@@ -126,6 +154,8 @@ export default function Game({ params }: { params: { game: string } }) {
             </div>
           ))}
         </div>
+        */}
+
       </section>
     </main>
   );
@@ -136,10 +166,11 @@ const content = [
     id: "lol",
     title: "LEAGUE OF LEGENDS",
     description:
-      'League of Legends ist ein teambasiertes, Mehrspieler-Online-Battle-Arena-Spiel (MOBA), in dem Spieler als "Champions" in einem 5-gegen-5-Format gegeneinander antreten. Ziel ist es, die Basis des gegnerischen Teams zu zerstören, während man gleichzeitig seine eigene verteidigt. Jeder Champion hat einzigartige Fähigkeiten und Rollen, die es den Spielern ermöglichen, verschiedene Strategien zu verfolgen, um den Sieg zu erringen. Das Spiel ist bekannt für sein kompetitives Gameplay, ständige Updates und eine große internationale Spielerbasis.',
+      'In der League-of-Legends-Abteilung von Engines Stuttgart e.V. verbinden wir ambitionierten Wettkampf in der Metropolregion Stuttgart mit einer offenen, aktiven Community. Ein besonderes Aushängeschild ist unsere Kooperation mit dem VfB Stuttgart, aus der unser gemeinsames Team VfB x Engines Stuttgart in Division 3 der Prime League hervorgegangen ist. Gleichzeitig richtet sich unsere Abteilung längst nicht nur an Spieler auf Top-Niveau: Wir stellen Teams in allen Skill-Bereichen auf, damit du in einem passenden Umfeld gemeinsam trainieren, dich im Teamplay weiterentwickeln und Liga-Luft schnuppern kannst. Egal, auf welcher Elo du aktuell spielst oder wie viel Erfahrung du mitbringst – bei uns ist jeder willkommen, der Lust auf faires Miteinander und League of Legends im Team hat.',
     background: LolBackground,
     backgroundAlt: "Character posing in a city",
     screenshot: LolScreenshot,
+    profilepicturealt:"A picture of the contact person",
     screenshotAlt: "Character pushing a lane with his minions",
     responsible: {
       name: 'Chris "CCX1307"',
@@ -176,10 +207,11 @@ const content = [
     id: "rocketleague",
     title: "ROCKET LEAUGE",
     description:
-      '"Rocket League" ist ein rasantes Spiel, das Fußball mit Rennspiel-Elementen kombiniert. Spieler steuern raketenbetriebene Autos und versuchen, einen riesigen Ball ins gegnerische Tor zu schießen. Zwei Teams mit bis zu vier Spielern treten in einer Arena gegeneinander an, nutzen Boosts für Geschwindigkeit und führen akrobatische Manöver aus. Ziel ist es, mehr Tore als das gegnerische Team zu erzielen. Das Spiel erfordert Geschick, Strategie und bietet durch verschiedene Modi und Fahrzeuganpassungen hohen Wiederspielwert.',
+      'In der Rocket-League-Abteilung von Engines Stuttgart e.V. trifft hohes Tempo auf eingespielte 3v3-Rotationen und starke Wurzeln in der Stuttgarter Szene. Der Verein ist im Rocket-League-Bereich aus dem Umfeld der Hochschule der Medien Stuttgart gewachsen und bringt das Spiel auch vor Ort auf die Bühne – etwa beim Engines Rocket League Cup live auf der Spielemesse Stuttgart. Egal, ob du schon sicher in der Luft unterwegs bist oder im Team an Boost-Management, Pässen und Stellungsspiel feilen willst: Bei uns findest du Mitspieler und ein Umfeld, in dem jeder willkommen ist.',
     background: RLBackground,
     backgroundAlt: "A rocket car jumping and shooting a ball",
     screenshot: RLScreenshot,
+    profilepicturealt:"A picture of the contact person",
     screenshotAlt: "Two rocket cars shooting a ball in a goal",
     responsible: {
       name: 'Akhi "Akhi"',
@@ -196,10 +228,11 @@ const content = [
     id: "valorant",
     title: "VALORANT",
     description:
-      '"Valorant" ist ein taktischer Ego-Shooter, bei dem zwei Teams mit je fünf Spielern gegeneinander antreten. Ein Team übernimmt die Rolle der Angreifer, die eine Bombe ("Spike") auf einem der festgelegten Plätze platzieren und verteidigen müssen, während das andere Team als Verteidiger versucht, dies zu verhindern oder die Bombe zu entschärfen. Jeder Spieler wählt einen Agenten mit einzigartigen Fähigkeiten, die strategisch eingesetzt werden, um das Team zum Sieg zu führen. Das Spiel erfordert präzises Zielen, Teamarbeit und taktisches Vorgehen, wobei Runden gewonnen werden, indem entweder alle Gegner eliminiert oder die Missionsziele erfüllt werden.',
+      'In der Valorant-Abteilung von Engines Stuttgart e.V. verbinden wir präzises Gunplay mit abgestimmtem Agenten-Teamplay auf DACH-Niveau. Unsere Teams treten regelmäßig in Wettbewerben wie der SpikeSeriesDACH, Project DACH, Premier und der VEC an und bereiten sich mit gemeinsamen Scrims, Lineup-Sessions und klaren Calls auf jeden Spieltag vor. Egal, ob du als Duelist Raum schaffst, mit Smokes die Map kontrollierst oder einfach ein verlässliches Fünfer-Team statt Solo-Queue suchst: Bei uns ist jeder willkommen, der Lust auf strukturiertes Zusammenspiel und eine faire Community hat.',
     background: ValorantBackground,
     backgroundAlt: "Valorant logo and a woman with a gun in front",
     screenshot: ValorantScreenshot,
+    profilepicturealt:"A picture of the contact person",
     screenshotAlt: "A fight scene in valorant, two people shooting a third one",
     responsible: {
       name: 'Marvin "Haikun"',
@@ -294,12 +327,36 @@ const content = [
     ],
   },
   {
+    id: "iracing",
+    title: "iRacing",
+    description:
+      'In der iRacing-Abteilung von Engines Stuttgart e.V. dreht sich alles um präzises Simracing und echte Teamarbeit auf der Langstrecke. Unser Schwerpunkt liegt auf Endurance-Rennen in den Klassen GTP und GT3, bei denen konstante Pace, saubere Überholmanöver im Verkehr, abgestimmte Setups und eine verlässliche Boxenstrategie über das Ergebnis entscheiden. Damit du dich fahrerisch gezielt weiterentwickeln kannst, bieten wir Coaching durch einen der besten Uniliga-F1-Fahrer an – mit konkretem Feedback zu Bremspunkten, Linienwahl, Rennintelligenz und Konstanz über lange Stints. Egal, ob du schon Langstrecken-Erfahrung im Rig gesammelt hast oder im Team den nächsten Schritt machen willst: Bei uns findest du eine motivierte Gruppe, in der jeder willkommen ist.',
+    background: iracingBackground,
+    profilepicture: iRacingLeitung,
+    profilepicturealt:"A picture of the contact person",
+    backgroundAlt: "Two cars racing eachother",
+    screenshot: iracingScrenshot,
+    screenshotAlt: "A drivers view of a racetrack",
+    responsible: {
+      name: 'Bjarne',
+      discordHandle: "Qwaki5447",
+      discordId: "477814535504265237",
+      
+    },
+    additionalInfo: [
+      { icon: "🚗", label: "Jeder für sich" },
+      { icon: "⚙️", label: "Detaillierte Physik" },
+      { icon: "🏎️", label: "Realistische Simulation" },
+    ],
+  },
+  {
     id: "sf6",
     title: "STREET FIGHTER 6",
     description:
       'Du willst mit uns "Street Fighter 6" spielen? Wir bieten dir ein gemeinsames regelmäßiges Training und VOD-Reviews mit einer unserer Coaches. Zusammen mit uns kannst du auf Turniere gehen, das nächste große Turnier anschauen oder auch einfach offline ein paar Runden gegen einander spielen.',
     background: SF6Background,
     backgroundAlt: "Characters standing menacingly",
+    profilepicturealt:"A picture of the contact person",
     screenshot: SF6Screenshot,
     screenshotAlt: "Ryu whiffing a kick",
     responsible: {
